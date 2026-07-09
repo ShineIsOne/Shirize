@@ -1,0 +1,2906 @@
+[
+  {
+    "rom": "arigatou",
+    "hir": "ありがとう",
+    "meaning": "terima kasih",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "ohayou",
+    "hir": "おはよう",
+    "meaning": "selamat pagi",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "konnichiwa",
+    "hir": "こんにちは",
+    "meaning": "halo / selamat siang",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "konbanwa",
+    "hir": "こんばんは",
+    "meaning": "selamat malam",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "oyasumi",
+    "hir": "おやすみ",
+    "meaning": "selamat beristirahat",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "sayounara",
+    "hir": "さようなら",
+    "meaning": "selamat tinggal",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "hajimemashite",
+    "hir": "はじめまして",
+    "meaning": "perkenalkan",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "itadakimasu",
+    "hir": "いただきます",
+    "meaning": "selamat makan",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "gochisousama",
+    "hir": "ごちそうさま",
+    "meaning": "terima kasih atas makanannya",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "sumimasen",
+    "hir": "すみません",
+    "meaning": "maaf / permisi",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "gomennasai",
+    "hir": "ごめんなさい",
+    "meaning": "mohon maaf",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "hai",
+    "hir": "はい",
+    "meaning": "ya",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "iie",
+    "hir": "いいえ",
+    "meaning": "tidak",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "onegaishimasu",
+    "hir": "おねがいします",
+    "meaning": "mohon bantuannya",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "shitsureishimasu",
+    "hir": "しつれいします",
+    "meaning": "permisi",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "okaeri",
+    "hir": "おかえり",
+    "meaning": "selamat datang kembali",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "tadaima",
+    "hir": "ただいま",
+    "meaning": "saya pulang",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "ittekimasu",
+    "hir": "いってきます",
+    "meaning": "saya pergi dulu",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "itterasshai",
+    "hir": "いってらっしゃい",
+    "meaning": "hati-hati di jalan",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "omedetou",
+    "hir": "おめでとう",
+    "meaning": "selamat",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kazoku",
+    "hir": "かぞく",
+    "meaning": "keluarga",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "chichi",
+    "hir": "ちち",
+    "meaning": "ayah (sendiri)",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "haha",
+    "hir": "はは",
+    "meaning": "ibu (sendiri)",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "otousan",
+    "hir": "おとうさん",
+    "meaning": "ayah",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "okaasan",
+    "hir": "おかあさん",
+    "meaning": "ibu",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "ani",
+    "hir": "あに",
+    "meaning": "kakak laki-laki (sendiri)",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "ane",
+    "hir": "あね",
+    "meaning": "kakak perempuan (sendiri)",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "oniisan",
+    "hir": "おにいさん",
+    "meaning": "kakak laki-laki",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "oneesan",
+    "hir": "おねえさん",
+    "meaning": "kakak perempuan",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "otouto",
+    "hir": "おとうと",
+    "meaning": "adik laki-laki",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "imouto",
+    "hir": "いもうと",
+    "meaning": "adik perempuan",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "ojisan",
+    "hir": "おじさん",
+    "meaning": "paman",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "obasan",
+    "hir": "おばさん",
+    "meaning": "bibi",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "ojiisan",
+    "hir": "おじいさん",
+    "meaning": "kakek",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "obaasan",
+    "hir": "おばあさん",
+    "meaning": "nenek",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kodomo",
+    "hir": "こども",
+    "meaning": "anak",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "musuko",
+    "hir": "むすこ",
+    "meaning": "anak laki-laki",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "musume",
+    "hir": "むすめ",
+    "meaning": "anak perempuan",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "mago",
+    "hir": "まご",
+    "meaning": "cucu",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kyoudai",
+    "hir": "きょうだい",
+    "meaning": "saudara",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "ichi",
+    "hir": "いち",
+    "meaning": "satu",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "ni",
+    "hir": "に",
+    "meaning": "dua",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "san",
+    "hir": "さん",
+    "meaning": "tiga",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "yon",
+    "hir": "よん",
+    "meaning": "empat",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "go",
+    "hir": "ご",
+    "meaning": "lima",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "roku",
+    "hir": "ろく",
+    "meaning": "enam",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "nana",
+    "hir": "なな",
+    "meaning": "tujuh",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "hachi",
+    "hir": "はち",
+    "meaning": "delapan",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kyuu",
+    "hir": "きゅう",
+    "meaning": "sembilan",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "juu",
+    "hir": "じゅう",
+    "meaning": "sepuluh",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "hyaku",
+    "hir": "ひゃく",
+    "meaning": "seratus",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "sen",
+    "hir": "せん",
+    "meaning": "seribu",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "man",
+    "hir": "まん",
+    "meaning": "sepuluh ribu",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "rei",
+    "hir": "れい",
+    "meaning": "nol",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "aka",
+    "hir": "あか",
+    "meaning": "merah",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "ao",
+    "hir": "あお",
+    "meaning": "biru",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "shiro",
+    "hir": "しろ",
+    "meaning": "putih",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kuro",
+    "hir": "くろ",
+    "meaning": "hitam",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kiiro",
+    "hir": "きいろ",
+    "meaning": "kuning",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "midori",
+    "hir": "みどり",
+    "meaning": "hijau",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "chairo",
+    "hir": "ちゃいろ",
+    "meaning": "cokelat",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "murasaki",
+    "hir": "むらさき",
+    "meaning": "ungu",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "haiiro",
+    "hir": "はいいろ",
+    "meaning": "abu-abu",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "momoiro",
+    "hir": "ももいろ",
+    "meaning": "merah muda (persik)",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "inu",
+    "hir": "いぬ",
+    "meaning": "anjing",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "neko",
+    "hir": "ねこ",
+    "meaning": "kucing",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "tori",
+    "hir": "とり",
+    "meaning": "burung",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "sakana",
+    "hir": "さかな",
+    "meaning": "ikan",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "uma",
+    "hir": "うま",
+    "meaning": "kuda",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "ushi",
+    "hir": "うし",
+    "meaning": "sapi",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "buta",
+    "hir": "ぶた",
+    "meaning": "babi",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "hitsuji",
+    "hir": "ひつじ",
+    "meaning": "domba",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "saru",
+    "hir": "さる",
+    "meaning": "monyet",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "zou",
+    "hir": "ぞう",
+    "meaning": "gajah",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kuma",
+    "hir": "くま",
+    "meaning": "beruang",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "usagi",
+    "hir": "うさぎ",
+    "meaning": "kelinci",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "hebi",
+    "hir": "へび",
+    "meaning": "ular",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "wani",
+    "hir": "わに",
+    "meaning": "buaya",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kaeru",
+    "hir": "かえる",
+    "meaning": "katak",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kirin",
+    "hir": "きりん",
+    "meaning": "jerapah",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "tora",
+    "hir": "とら",
+    "meaning": "harimau",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kitsune",
+    "hir": "きつね",
+    "meaning": "rubah",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "tanuki",
+    "hir": "たぬき",
+    "meaning": "anjing rakun",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "risu",
+    "hir": "りす",
+    "meaning": "tupai",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "nezumi",
+    "hir": "ねずみ",
+    "meaning": "tikus",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "mushi",
+    "hir": "むし",
+    "meaning": "serangga",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "chou",
+    "hir": "ちょう",
+    "meaning": "kupu-kupu",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "ari",
+    "hir": "あり",
+    "meaning": "semut",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "hachi",
+    "hir": "はち",
+    "meaning": "lebah",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kumo",
+    "hir": "くも",
+    "meaning": "laba-laba",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kani",
+    "hir": "かに",
+    "meaning": "kepiting",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "ebi",
+    "hir": "えび",
+    "meaning": "udang",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "tako",
+    "hir": "たこ",
+    "meaning": "gurita",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "ika",
+    "hir": "いか",
+    "meaning": "cumi-cumi",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kame",
+    "hir": "かめ",
+    "meaning": "kura-kura",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "yama",
+    "hir": "やま",
+    "meaning": "gunung",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kawa",
+    "hir": "かわ",
+    "meaning": "sungai",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "umi",
+    "hir": "うみ",
+    "meaning": "laut",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "sora",
+    "hir": "そら",
+    "meaning": "langit",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "taiyou",
+    "hir": "たいよう",
+    "meaning": "matahari",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "tsuki",
+    "hir": "つき",
+    "meaning": "bulan",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "hoshi",
+    "hir": "ほし",
+    "meaning": "bintang",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kumo",
+    "hir": "くも",
+    "meaning": "awan",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "ame",
+    "hir": "あめ",
+    "meaning": "hujan",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "yuki",
+    "hir": "ゆき",
+    "meaning": "salju",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kaze",
+    "hir": "かぜ",
+    "meaning": "angin",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "ki",
+    "hir": "き",
+    "meaning": "pohon",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "hana",
+    "hir": "はな",
+    "meaning": "bunga",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kusa",
+    "hir": "くさ",
+    "meaning": "rumput",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "mori",
+    "hir": "もり",
+    "meaning": "hutan",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "hayashi",
+    "hir": "はやし",
+    "meaning": "rimba",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "shima",
+    "hir": "しま",
+    "meaning": "pulau",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "mizu",
+    "hir": "みず",
+    "meaning": "air",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "hi",
+    "hir": "ひ",
+    "meaning": "api",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "tsuchi",
+    "hir": "つち",
+    "meaning": "tanah",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "ishi",
+    "hir": "いし",
+    "meaning": "batu",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "suna",
+    "hir": "すな",
+    "meaning": "pasir",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "michi",
+    "hir": "みち",
+    "meaning": "jalan",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "hare",
+    "hir": "はれ",
+    "meaning": "cerah",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kumori",
+    "hir": "くもり",
+    "meaning": "berawan",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "arashi",
+    "hir": "あらし",
+    "meaning": "badai",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kaminari",
+    "hir": "かみなり",
+    "meaning": "petir",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "tsuyu",
+    "hir": "つゆ",
+    "meaning": "musim hujan",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "natsu",
+    "hir": "なつ",
+    "meaning": "musim panas",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "aki",
+    "hir": "あき",
+    "meaning": "musim gugur",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "fuyu",
+    "hir": "ふゆ",
+    "meaning": "musim dingin",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "haru",
+    "hir": "はる",
+    "meaning": "musim semi",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "karada",
+    "hir": "からだ",
+    "meaning": "tubuh",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "atama",
+    "hir": "あたま",
+    "meaning": "kepala",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kao",
+    "hir": "かお",
+    "meaning": "wajah",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "me",
+    "hir": "め",
+    "meaning": "mata",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "mimi",
+    "hir": "みみ",
+    "meaning": "telinga",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "hana",
+    "hir": "はな",
+    "meaning": "hidung",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kuchi",
+    "hir": "くち",
+    "meaning": "mulut",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "ha",
+    "hir": "は",
+    "meaning": "gigi",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kubi",
+    "hir": "くび",
+    "meaning": "leher",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kata",
+    "hir": "かた",
+    "meaning": "bahu",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "ude",
+    "hir": "うで",
+    "meaning": "lengan",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "te",
+    "hir": "て",
+    "meaning": "tangan",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "yubi",
+    "hir": "ゆび",
+    "meaning": "jari",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "mune",
+    "hir": "むね",
+    "meaning": "dada",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "onaka",
+    "hir": "おなか",
+    "meaning": "perut",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "koshi",
+    "hir": "こし",
+    "meaning": "pinggang",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "ashi",
+    "hir": "あし",
+    "meaning": "kaki",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "hiza",
+    "hir": "ひざ",
+    "meaning": "lutut",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "senaka",
+    "hir": "せなか",
+    "meaning": "punggung",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kami",
+    "hir": "かみ",
+    "meaning": "rambut",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "shinzou",
+    "hir": "しんぞう",
+    "meaning": "jantung",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "hone",
+    "hir": "ほね",
+    "meaning": "tulang",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "chi",
+    "hir": "ち",
+    "meaning": "darah",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "hifu",
+    "hir": "ひふ",
+    "meaning": "kulit",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "tsume",
+    "hir": "つめ",
+    "meaning": "kuku",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "mayu",
+    "hir": "まゆ",
+    "meaning": "alis",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "matsuge",
+    "hir": "まつげ",
+    "meaning": "bulu mata",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "hoppe",
+    "hir": "ほっぺ",
+    "meaning": "pipi",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "ago",
+    "hir": "あご",
+    "meaning": "dagu",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "hiji",
+    "hir": "ひじ",
+    "meaning": "siku",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "ie",
+    "hir": "いえ",
+    "meaning": "rumah",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "heya",
+    "hir": "へや",
+    "meaning": "kamar",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "mado",
+    "hir": "まど",
+    "meaning": "jendela",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "tsukue",
+    "hir": "つくえ",
+    "meaning": "meja",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "isu",
+    "hir": "いす",
+    "meaning": "kursi",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "hondana",
+    "hir": "ほんだな",
+    "meaning": "rak buku",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "denki",
+    "hir": "でんき",
+    "meaning": "lampu / listrik",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kagami",
+    "hir": "かがみ",
+    "meaning": "cermin",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "furo",
+    "hir": "ふろ",
+    "meaning": "bak mandi",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "daidokoro",
+    "hir": "だいどころ",
+    "meaning": "dapur",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "makura",
+    "hir": "まくら",
+    "meaning": "bantal",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "futon",
+    "hir": "ふとん",
+    "meaning": "kasur lipat",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "hashi",
+    "hir": "はし",
+    "meaning": "sumpit",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "osara",
+    "hir": "おさら",
+    "meaning": "piring",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "chawan",
+    "hir": "ちゃわん",
+    "meaning": "mangkuk nasi",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "houki",
+    "hir": "ほうき",
+    "meaning": "sapu",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kagi",
+    "hir": "かぎ",
+    "meaning": "kunci",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "saifu",
+    "hir": "さいふ",
+    "meaning": "dompet",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kaban",
+    "hir": "かばん",
+    "meaning": "tas",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "fuku",
+    "hir": "ふく",
+    "meaning": "pakaian",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kutsu",
+    "hir": "くつ",
+    "meaning": "sepatu",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kutsushita",
+    "hir": "くつした",
+    "meaning": "kaos kaki",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "boushi",
+    "hir": "ぼうし",
+    "meaning": "topi",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kasa",
+    "hir": "かさ",
+    "meaning": "payung",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "tokei",
+    "hir": "とけい",
+    "meaning": "jam",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "shinbun",
+    "hir": "しんぶん",
+    "meaning": "koran",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "hon",
+    "hir": "ほん",
+    "meaning": "buku",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kami",
+    "hir": "かみ",
+    "meaning": "kertas",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "enpitsu",
+    "hir": "えんぴつ",
+    "meaning": "pensil",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "keshigomu",
+    "hir": "けしごむ",
+    "meaning": "penghapus",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "hasami",
+    "hir": "はさみ",
+    "meaning": "gunting",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "gohan",
+    "hir": "ごはん",
+    "meaning": "nasi / makanan",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "niku",
+    "hir": "にく",
+    "meaning": "daging",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "yasai",
+    "hir": "やさい",
+    "meaning": "sayuran",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kudamono",
+    "hir": "くだもの",
+    "meaning": "buah-buahan",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "tamago",
+    "hir": "たまご",
+    "meaning": "telur",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "mizu",
+    "hir": "みず",
+    "meaning": "air",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "ocha",
+    "hir": "おちゃ",
+    "meaning": "teh",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "osake",
+    "hir": "おさけ",
+    "meaning": "alkohol / sake",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "gyuunyuu",
+    "hir": "ぎゅうにゅう",
+    "meaning": "susu sapi",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kome",
+    "hir": "こめ",
+    "meaning": "beras",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "shio",
+    "hir": "しお",
+    "meaning": "garam",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "satou",
+    "hir": "さとう",
+    "meaning": "gula",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "shouyu",
+    "hir": "しょうゆ",
+    "meaning": "kecap asin",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "miso",
+    "hir": "みそ",
+    "meaning": "tauco jepang",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "abura",
+    "hir": "あぶら",
+    "meaning": "minyak",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "ringo",
+    "hir": "りんご",
+    "meaning": "apel",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "mikan",
+    "hir": "みかん",
+    "meaning": "jeruk",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "suika",
+    "hir": "すいか",
+    "meaning": "semangka",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "ichigo",
+    "hir": "いちご",
+    "meaning": "stroberi",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "momo",
+    "hir": "もも",
+    "meaning": "persik",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "budou",
+    "hir": "ぶどう",
+    "meaning": "anggur",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "nashi",
+    "hir": "なし",
+    "meaning": "pir",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kaki",
+    "hir": "かき",
+    "meaning": "kesemek",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kyuuri",
+    "hir": "きゅうり",
+    "meaning": "timun",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "nasu",
+    "hir": "なす",
+    "meaning": "terong",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "ninjin",
+    "hir": "にんじん",
+    "meaning": "wortel",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "daikon",
+    "hir": "だいこん",
+    "meaning": "lobak",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "jagaimo",
+    "hir": "じゃがいも",
+    "meaning": "kentang",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "tamanegi",
+    "hir": "たまねぎ",
+    "meaning": "bawang bombay",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kinoko",
+    "hir": "きのこ",
+    "meaning": "jamur",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "umeboshi",
+    "hir": "うめぼし",
+    "meaning": "asinan prem",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "nattou",
+    "hir": "なっとう",
+    "meaning": "kedelai fermentasi",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "toufu",
+    "hir": "とうふ",
+    "meaning": "tahu",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "soba",
+    "hir": "そば",
+    "meaning": "mi gandum hitam",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "udon",
+    "hir": "うどん",
+    "meaning": "mi tebal",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "sushi",
+    "hir": "すし",
+    "meaning": "sushi",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "sashimi",
+    "hir": "さしみ",
+    "meaning": "ikan mentah",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "tenpura",
+    "hir": "てんぷら",
+    "meaning": "gorengan",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "okashi",
+    "hir": "おかし",
+    "meaning": "snack / permen",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "ame",
+    "hir": "あめ",
+    "meaning": "permen",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "taberu",
+    "hir": "たべる",
+    "meaning": "makan",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "nomu",
+    "hir": "のむ",
+    "meaning": "minum",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "iku",
+    "hir": "いく",
+    "meaning": "pergi",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kuru",
+    "hir": "くる",
+    "meaning": "datang",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kaeru",
+    "hir": "かえる",
+    "meaning": "pulang",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "miru",
+    "hir": "みる",
+    "meaning": "melihat",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kiku",
+    "hir": "きく",
+    "meaning": "mendengar / bertanya",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "yomu",
+    "hir": "よむ",
+    "meaning": "membaca",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kaku",
+    "hir": "かく",
+    "meaning": "menulis",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "hanasu",
+    "hir": "はなす",
+    "meaning": "berbicara",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "neru",
+    "hir": "ねる",
+    "meaning": "tidur",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "okiru",
+    "hir": "おきる",
+    "meaning": "bangun",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "suwaru",
+    "hir": "すわる",
+    "meaning": "duduk",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "tatsu",
+    "hir": "たつ",
+    "meaning": "berdiri",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "aruku",
+    "hir": "あるく",
+    "meaning": "berjalan",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "hashiru",
+    "hir": "はしる",
+    "meaning": "berlari",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "oyogu",
+    "hir": "およぐ",
+    "meaning": "berenang",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "utau",
+    "hir": "うたう",
+    "meaning": "bernyanyi",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "odoru",
+    "hir": "おどる",
+    "meaning": "menari",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "asobu",
+    "hir": "あそぶ",
+    "meaning": "bermain",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "matsu",
+    "hir": "まつ",
+    "meaning": "menunggu",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "isogu",
+    "hir": "いそぐ",
+    "meaning": "terburu-buru",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "tsukuru",
+    "hir": "つくる",
+    "meaning": "membuat",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kau",
+    "hir": "かう",
+    "meaning": "membeli",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "uru",
+    "hir": "うる",
+    "meaning": "menjual",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "ageru",
+    "hir": "あげる",
+    "meaning": "memberi",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "morau",
+    "hir": "もらう",
+    "meaning": "menerima",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kariru",
+    "hir": "かりる",
+    "meaning": "meminjam",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kasu",
+    "hir": "かす",
+    "meaning": "meminjamkan",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "oshieru",
+    "hir": "おしえる",
+    "meaning": "mengajar",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "narau",
+    "hir": "ならう",
+    "meaning": "belajar",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "benkyousuru",
+    "hir": "べんきょうする",
+    "meaning": "belajar (formal)",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "shigotosuru",
+    "hir": "しごとする",
+    "meaning": "bekerja",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "soujisuru",
+    "hir": "そうじする",
+    "meaning": "membersihkan",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "sentakusuru",
+    "hir": "せんたくする",
+    "meaning": "mencuci baju",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "ryourisuru",
+    "hir": "りょうりする",
+    "meaning": "memasak",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "denwasuru",
+    "hir": "でんわする",
+    "meaning": "menelepon",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kekkonsuru",
+    "hir": "けっこんする",
+    "meaning": "menikah",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "shinpaisuru",
+    "hir": "しんぱいする",
+    "meaning": "khawatir",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "bikkurisuru",
+    "hir": "びっくりする",
+    "meaning": "terkejut",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "shiru",
+    "hir": "しる",
+    "meaning": "tahu",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "omou",
+    "hir": "おもう",
+    "meaning": "berpikir",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "wakaru",
+    "hir": "わかる",
+    "meaning": "mengerti",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "dekiru",
+    "hir": "できる",
+    "meaning": "bisa",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "tsukau",
+    "hir": "つかう",
+    "meaning": "menggunakan",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "hajimaru",
+    "hir": "はじまる",
+    "meaning": "mulai",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "owaru",
+    "hir": "おわる",
+    "meaning": "selesai",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "ookii",
+    "hir": "おおきい",
+    "meaning": "besar",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "chiisai",
+    "hir": "ちいさい",
+    "meaning": "kecil",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "nagai",
+    "hir": "ながい",
+    "meaning": "panjang",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "mijikai",
+    "hir": "みじかい",
+    "meaning": "pendek",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "takai",
+    "hir": "たかい",
+    "meaning": "tinggi / mahal",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "hikui",
+    "hir": "ひくい",
+    "meaning": "rendah",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "yasui",
+    "hir": "やすい",
+    "meaning": "murah",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "atarashii",
+    "hir": "あたらしい",
+    "meaning": "baru",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "furui",
+    "hir": "ふるい",
+    "meaning": "lama",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "ii",
+    "hir": "いい",
+    "meaning": "bagus",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "warui",
+    "hir": "わるい",
+    "meaning": "buruk",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "muzukashii",
+    "hir": "むずかしい",
+    "meaning": "sulit",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "yasashii",
+    "hir": "やさしい",
+    "meaning": "mudah / baik hati",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "atsui",
+    "hir": "あつい",
+    "meaning": "panas",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "samui",
+    "hir": "さむい",
+    "meaning": "dingin (cuaca)",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "tsumetai",
+    "hir": "つめたい",
+    "meaning": "dingin (benda)",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "suzushii",
+    "hir": "すずしい",
+    "meaning": "sejuk",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "omoshiroi",
+    "hir": "おもしろい",
+    "meaning": "menarik",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "tanoshii",
+    "hir": "たのしい",
+    "meaning": "menyenangkan",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "isogashii",
+    "hir": "いそがしい",
+    "meaning": "sibuk",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "oishii",
+    "hir": "おいしい",
+    "meaning": "enak",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "mazui",
+    "hir": "まずい",
+    "meaning": "tidak enak",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "amai",
+    "hir": "あまい",
+    "meaning": "manis",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "karai",
+    "hir": "からい",
+    "meaning": "pedas",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "nigai",
+    "hir": "にがい",
+    "meaning": "pahit",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "shioppai",
+    "hir": "しおっぱい",
+    "meaning": "asin",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "hiroi",
+    "hir": "ひろい",
+    "meaning": "luas",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "semai",
+    "hir": "せまい",
+    "meaning": "sempit",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "hayai",
+    "hir": "はやい",
+    "meaning": "cepat / pagi-pagi",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "osoi",
+    "hir": "おそい",
+    "meaning": "lambat / terlambat",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "tooi",
+    "hir": "とおい",
+    "meaning": "jauh",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "chikai",
+    "hir": "ちかい",
+    "meaning": "dekat",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kurai",
+    "hir": "くらい",
+    "meaning": "gelap",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "akarui",
+    "hir": "あかるい",
+    "meaning": "terang",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "tsuyoi",
+    "hir": "つよい",
+    "meaning": "kuat",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "yowai",
+    "hir": "よわい",
+    "meaning": "lemah",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "omoi",
+    "hir": "おもい",
+    "meaning": "berat",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "karui",
+    "hir": "かるい",
+    "meaning": "ringan",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "utsukushii",
+    "hir": "うつくしい",
+    "meaning": "indah",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kawaii",
+    "hir": "かわいい",
+    "meaning": "lucu / imut",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kirei",
+    "hir": "きれい",
+    "meaning": "bersih / cantik",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "shizuka",
+    "hir": "しずか",
+    "meaning": "tenang",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "nigiyaka",
+    "hir": "にぎやか",
+    "meaning": "ramai",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "hima",
+    "hir": "ひま",
+    "meaning": "senggang",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "benri",
+    "hir": "べんり",
+    "meaning": "praktis",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "fuben",
+    "hir": "ふべん",
+    "meaning": "tidak praktis",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "genki",
+    "hir": "げんき",
+    "meaning": "sehat",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "shinsetsu",
+    "hir": "しんせつ",
+    "meaning": "baik hati (formal)",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "daisuki",
+    "hir": "だいすき",
+    "meaning": "sangat suka",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kirai",
+    "hir": "きらい",
+    "meaning": "benci",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "jouzu",
+    "hir": "じょうず",
+    "meaning": "mahir",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "heta",
+    "hir": "へた",
+    "meaning": "payah",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "gakkou",
+    "hir": "がっこう",
+    "meaning": "sekolah",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "daigaku",
+    "hir": "だいがく",
+    "meaning": "universitas",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kyoushitsu",
+    "hir": "きょうしつ",
+    "meaning": "ruang kelas",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "shokudou",
+    "hir": "しょくどう",
+    "meaning": "kantin",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "toshokan",
+    "hir": "としょかん",
+    "meaning": "perpustakaan",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "taiikukan",
+    "hir": "たいいくかん",
+    "meaning": "gedung olahraga",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "jimusho",
+    "hir": "じむしょ",
+    "meaning": "kantor",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kaisha",
+    "hir": "かいしゃ",
+    "meaning": "perusahaan",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "mise",
+    "hir": "みせ",
+    "meaning": "toko",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kouen",
+    "hir": "こうえん",
+    "meaning": "taman",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "byouin",
+    "hir": "びょういん",
+    "meaning": "rumah sakit",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "ginkou",
+    "hir": "ぎんこう",
+    "meaning": "bank",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "yuubinkyoku",
+    "hir": "ゆうびんきょく",
+    "meaning": "kantor pos",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "eki",
+    "hir": "えき",
+    "meaning": "stasiun",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "basutei",
+    "hir": "ばすてい",
+    "meaning": "halte bus",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kuukou",
+    "hir": "くうこう",
+    "meaning": "bandara",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "minato",
+    "hir": "みなと",
+    "meaning": "pelabuhan",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "jinja",
+    "hir": "じんじゃ",
+    "meaning": "kuil shinto",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "otera",
+    "hir": "おてら",
+    "meaning": "kuil budha",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kyoukai",
+    "hir": "きょうかい",
+    "meaning": "gereja",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "machi",
+    "hir": "まち",
+    "meaning": "kota",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "mura",
+    "hir": "むら",
+    "meaning": "desa",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kuni",
+    "hir": "くに",
+    "meaning": "negara",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "nihon",
+    "hir": "にほん",
+    "meaning": "Jepang",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kaigai",
+    "hir": "かいがい",
+    "meaning": "luar negeri",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "ima",
+    "hir": "いま",
+    "meaning": "sekarang",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kyou",
+    "hir": "きょう",
+    "meaning": "hari ini",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "ashita",
+    "hir": "あした",
+    "meaning": "besok",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "asatte",
+    "hir": "あさって",
+    "meaning": "lusa",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kinou",
+    "hir": "きのう",
+    "meaning": "kemarin",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "ototoi",
+    "hir": "おととい",
+    "meaning": "dua hari lalu",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kesa",
+    "hir": "けさ",
+    "meaning": "tadi pagi",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "yuugata",
+    "hir": "ゆうがた",
+    "meaning": "sore",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "ban",
+    "hir": "ばん",
+    "meaning": "malam",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "yoru",
+    "hir": "よる",
+    "meaning": "malam",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "asa",
+    "hir": "あさ",
+    "meaning": "pagi",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "hiru",
+    "hir": "ひる",
+    "meaning": "siang",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "shougo",
+    "hir": "しょうご",
+    "meaning": "tengah hari",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "mainichi",
+    "hir": "まいにち",
+    "meaning": "setiap hari",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "maiban",
+    "hir": "まいばん",
+    "meaning": "setiap malam",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "maiasa",
+    "hir": "まいあさ",
+    "meaning": "setiap pagi",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "senshuu",
+    "hir": "せんしゅう",
+    "meaning": "minggu lalu",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "konshuu",
+    "hir": "こんしゅう",
+    "meaning": "minggu ini",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "raishuu",
+    "hir": "らいしゅう",
+    "meaning": "minggu depan",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "sengetsu",
+    "hir": "せんげつ",
+    "meaning": "bulan lalu",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kongetsu",
+    "hir": "こんげつ",
+    "meaning": "bulan ini",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "raigetsu",
+    "hir": "らいげつ",
+    "meaning": "bulan depan",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kyonen",
+    "hir": "きょねん",
+    "meaning": "tahun lalu",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kotoshi",
+    "hir": "ことし",
+    "meaning": "tahun ini",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "rainen",
+    "hir": "らいねん",
+    "meaning": "tahun depan",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "shuumatsu",
+    "hir": "しゅうまつ",
+    "meaning": "akhir pekan",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "tanjoubi",
+    "hir": "たんじょうび",
+    "meaning": "ulang tahun",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "nichiyoubi",
+    "hir": "にちようび",
+    "meaning": "hari Minggu",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "getsuyoubi",
+    "hir": "げつようび",
+    "meaning": "hari Senin",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kayoubi",
+    "hir": "かようび",
+    "meaning": "hari Selasa",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "suiyoubi",
+    "hir": "すいようび",
+    "meaning": "hari Rabu",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "mokuyoubi",
+    "hir": "もくようび",
+    "meaning": "hari Kamis",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kin'youbi",
+    "hir": "きんようび",
+    "meaning": "hari Jumat",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "doyoubi",
+    "hir": "どようび",
+    "meaning": "hari Sabtu",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "ichigatsu",
+    "hir": "いちがつ",
+    "meaning": "Januari",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "nigatsu",
+    "hir": "にがつ",
+    "meaning": "Februari",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "sangatsu",
+    "hir": "さんがつ",
+    "meaning": "Maret",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "shigatsu",
+    "hir": "しがつ",
+    "meaning": "April",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "gogatsu",
+    "hir": "ごがつ",
+    "meaning": "Mei",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "rokugatsu",
+    "hir": "ろくがつ",
+    "meaning": "Juni",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "shichigatsu",
+    "hir": "しちがつ",
+    "meaning": "Juli",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "hachigatsu",
+    "hir": "はちがつ",
+    "meaning": "Agustus",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kugatsu",
+    "hir": "くがつ",
+    "meaning": "September",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "juugatsu",
+    "hir": "じゅうがつ",
+    "meaning": "Oktober",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "juuichigatsu",
+    "hir": "じゅういちがつ",
+    "meaning": "November",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "juunigatsu",
+    "hir": "じゅうにがつ",
+    "meaning": "Desember",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "sensei",
+    "hir": "せんせい",
+    "meaning": "guru / dosen",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "gakusei",
+    "hir": "がくせい",
+    "meaning": "siswa",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "isha",
+    "hir": "いしゃ",
+    "meaning": "dokter",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kangoshi",
+    "hir": "かんごし",
+    "meaning": "perawat",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "keisatsukan",
+    "hir": "けいさつかん",
+    "meaning": "polisi",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "ten'in",
+    "hir": "てんいん",
+    "meaning": "pelayan toko",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "ginkouin",
+    "hir": "ぎんこういん",
+    "meaning": "pegawai bank",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kaishain",
+    "hir": "かいしゃいん",
+    "meaning": "pegawai kantor",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "shufu",
+    "hir": "しゅふ",
+    "meaning": "ibu rumah tangga",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "tenshu",
+    "hir": "てんしゅ",
+    "meaning": "pemilik toko",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "nouka",
+    "hir": "のうか",
+    "meaning": "petani",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "ryoushi",
+    "hir": "りょうし",
+    "meaning": "nelayan",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "untenshu",
+    "hir": "うんてんしゅ",
+    "meaning": "sopir",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "gaka",
+    "hir": "がか",
+    "meaning": "pelukis",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "sakka",
+    "hir": "さっか",
+    "meaning": "penulis",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "ureshii",
+    "hir": "うれしい",
+    "meaning": "senang",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kanashii",
+    "hir": "かなしい",
+    "meaning": "sedih",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "sabishii",
+    "hir": "さびしい",
+    "meaning": "kesepian",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kowai",
+    "hir": "こわい",
+    "meaning": "takut",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "itai",
+    "hir": "いたい",
+    "meaning": "sakit",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "nemui",
+    "hir": "ねむい",
+    "meaning": "mengantuk",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "tsukareta",
+    "hir": "つかれた",
+    "meaning": "lelah",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "shiawase",
+    "hir": "しあわせ",
+    "meaning": "bahagia",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "shinpai",
+    "hir": "しんぱい",
+    "meaning": "cemas",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "anshin",
+    "hir": "あんしん",
+    "meaning": "lega",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "odoroki",
+    "hir": "おどろき",
+    "meaning": "kagum / kaget",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "hazukashii",
+    "hir": "はずかしい",
+    "meaning": "malu",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "ikari",
+    "hir": "いかり",
+    "meaning": "marah",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "fuan",
+    "hir": "ふあん",
+    "meaning": "gelisah",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "namae",
+    "hir": "なまえ",
+    "meaning": "nama",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "denwa",
+    "hir": "でんわ",
+    "meaning": "telepon",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "bangou",
+    "hir": "ばんごう",
+    "meaning": "nomor",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "shashin",
+    "hir": "しゃしん",
+    "meaning": "foto",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "e",
+    "hir": "え",
+    "meaning": "gambar",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "ongaku",
+    "hir": "おんがく",
+    "meaning": "musik",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "uta",
+    "hir": "うた",
+    "meaning": "lagu",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "ryokou",
+    "hir": "りょこう",
+    "meaning": "wisata / perjalanan",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "sanpo",
+    "hir": "さんぽ",
+    "meaning": "jalan-jalan santai",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kaimono",
+    "hir": "かいもの",
+    "meaning": "belanja",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "shukudai",
+    "hir": "しゅくだい",
+    "meaning": "PR",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "shiken",
+    "hir": "しけん",
+    "meaning": "ujian",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "jugyou",
+    "hir": "じゅぎょう",
+    "meaning": "pelajaran di kelas",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "yasumi",
+    "hir": "やすみ",
+    "meaning": "libur / istirahat",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kyuuka",
+    "hir": "きゅうか",
+    "meaning": "cuti",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "imi",
+    "hir": "いみ",
+    "meaning": "arti",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kotoba",
+    "hir": "ことば",
+    "meaning": "kata-kata",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "bunpou",
+    "hir": "ぶんぽう",
+    "meaning": "tata bahasa",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kaiwa",
+    "hir": "かいわ",
+    "meaning": "percakapan",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "yume",
+    "hir": "ゆめ",
+    "meaning": "mimpi",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "hikari",
+    "hir": "ひかり",
+    "meaning": "cahaya",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kage",
+    "hir": "かげ",
+    "meaning": "bayangan",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "oto",
+    "hir": "おと",
+    "meaning": "suara (benda)",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "koe",
+    "hir": "こえ",
+    "meaning": "suara (makhluk hidup)",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kaori",
+    "hir": "かおり",
+    "meaning": "aroma / wangi",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "aji",
+    "hir": "あじ",
+    "meaning": "rasa",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "netsu",
+    "hir": "ねつ",
+    "meaning": "panas / demam",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kaze",
+    "hir": "かぜ",
+    "meaning": "flu / masuk angin",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kusuri",
+    "hir": "くすり",
+    "meaning": "obat",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "michi",
+    "hir": "みち",
+    "meaning": "jalan",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kado",
+    "hir": "かど",
+    "meaning": "sudut jalan",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "shingou",
+    "hir": "しんごう",
+    "meaning": "lampu lalu lintas",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "hashi",
+    "hir": "はし",
+    "meaning": "jembatan",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kousaten",
+    "hir": "こうさてん",
+    "meaning": "perempatan",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "jidousha",
+    "hir": "じどうしゃ",
+    "meaning": "mobil",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "densha",
+    "hir": "でんしゃ",
+    "meaning": "kereta listrik",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "chikatetsu",
+    "hir": "ちかてつ",
+    "meaning": "kereta bawah tanah",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "jitensha",
+    "hir": "じてんしゃ",
+    "meaning": "sepeda",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "hikouki",
+    "hir": "ひこうき",
+    "meaning": "pesawat terbang",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "fune",
+    "hir": "ふね",
+    "meaning": "kapal",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "nimotsu",
+    "hir": "にもつ",
+    "meaning": "barang bawaan / bagasi",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "okane",
+    "hir": "おかね",
+    "meaning": "uang",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kippu",
+    "hir": "きっぷ",
+    "meaning": "tiket",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "yoyaku",
+    "hir": "よやく",
+    "meaning": "reservasi",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "okurimono",
+    "hir": "おくりもの",
+    "meaning": "hadiah",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "omiyage",
+    "hir": "おみやげ",
+    "meaning": "oleh-oleh",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "matsuri",
+    "hir": "まつり",
+    "meaning": "festival",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "hanabi",
+    "hir": "はなび",
+    "meaning": "kembang api",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "shiai",
+    "hir": "しあい",
+    "meaning": "pertandingan",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "geijutsu",
+    "hir": "げいじゅつ",
+    "meaning": "seni",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "rekishi",
+    "hir": "れきし",
+    "meaning": "sejarah",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "chiri",
+    "hir": "ちり",
+    "meaning": "geografi",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "kagaku",
+    "hir": "かがく",
+    "meaning": "sains / kimia",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "suugaku",
+    "hir": "すうがく",
+    "meaning": "matematika",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "bungaku",
+    "hir": "ぶんがく",
+    "meaning": "sastra",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "keizai",
+    "hir": "けいざい",
+    "meaning": "ekonomi",
+    "origin": "Jepang"
+  },
+  {
+    "rom": "seiji",
+    "hir": "せいじ",
+    "meaning": "politik",
+    "origin": "Jepang"
+  }
+]
