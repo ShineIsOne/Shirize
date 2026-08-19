@@ -169,6 +169,17 @@ details pre {
 }
 #reset-btn:hover { color: var(--t1); border-color: var(--y2); }
 
+#mode-btn {
+  padding: 5px 9px; border-radius: 7px;
+  border: 1px solid var(--y1); background: transparent;
+  color: var(--t2); font-size: 11px;
+  font-family: 'DM Mono', monospace; cursor: pointer;
+  transition: all .13s; flex-shrink: 0;
+  display: flex; align-items: center; gap: 5px;
+}
+#mode-btn:hover { color: var(--y); border-color: var(--y2); }
+#mode-btn.active { color: var(--y); border-color: var(--y); background: var(--y0); }
+
 /* ── MOBILE MEDIA QUERIES ── */
 @media (max-width: 600px) {
   #topbar {
@@ -324,20 +335,24 @@ details pre {
 }
 
 .hir {
-  font-size: clamp(110px, 22vw, 180px);
-  line-height: 1; color: var(--y);
+  font-size: clamp(60px, 15vw, 150px);
+  line-height: 1.1; color: var(--y);
   text-shadow: 0 0 60px rgba(254,231,21,.18);
   font-family: 'Lora', serif;
   font-weight: 400;
+  text-align: center;
+  word-break: break-word;
 }
 .rom {
   font-family: 'DM Mono', monospace;
-  font-size: clamp(24px, 3.8vw, 36px);
+  font-size: clamp(20px, 3.5vw, 32px);
   color: var(--t1); letter-spacing: .06em;
+  text-align: center;
 }
 .mean {
-  font-size: clamp(26px, 4.2vw, 40px); font-weight: 700; color: var(--t0);
+  font-size: clamp(22px, 4vw, 36px); font-weight: 700; color: var(--t0);
   font-family: 'Sora', sans-serif;
+  text-align: center;
 }
 .orig {
   font-family: 'DM Mono', monospace; font-size: 13px; color: var(--t2);
@@ -646,6 +661,7 @@ details pre {
       </div>
       <button class="set-arrow" id="set-next" onclick="shiftBatch(1)" title="Set berikutnya">›</button>
 
+      <button id="mode-btn" onclick="toggleMode()" title="Ganti Mode">Tebak</button>
       <button id="range-btn" onclick="openRange()" title="Custom range">⇄ range</button>
       <button id="reset-btn" onclick="resetApp()">↩</button>
     </div>
@@ -707,11 +723,15 @@ details pre {
 <script>
 const BS = 10;
 let words = [], batch = 0;
-let mode = 'type';
+let mode = 'type'; // 'type' | 'quiz'
 let typeOrder = [];
 let typeIdx = 0;
 let typeDone = false;
 let typeAnswerVisible = false;
+
+let quizOrder = [];
+let idx = 0;
+let revealed = false;
 
 // ── CUSTOM RANGE ──
 let customRange = null; // null = off, {from:0, to:N} = word indices (0-based)
@@ -765,7 +785,7 @@ function romajiToHiragana(romaji) {
     }
     if (!matched && buf.length >= 2) {
       const c1 = buf[0], c2 = buf[1];
-      if (c1 === c2 && !'aiueon'.includes(c1)) { result += 'っ'; buf = buf.slice(1); continue; }
+      if (c1 === c2 && /[a-z]/.test(c1) && !'aiueon'.includes(c1)) { result += 'っ'; buf = buf.slice(1); continue; }
     }
     if (!matched) { result += buf[0]; buf = buf.slice(1); }
   }
@@ -826,7 +846,8 @@ function launch() {
   document.getElementById('import-screen').style.display = 'none';
   document.getElementById('app').classList.add('on');
   buildSelect();
-  initTypeOrder();
+  if (mode === 'quiz') initQuizOrder();
+  else initTypeOrder();
   render();
 }
 
@@ -852,12 +873,34 @@ function buildSelect() {
 function selectBatch(i) {
   const b = batches();
   batch = Math.max(0, Math.min(i, b.length-1));
-  initTypeOrder();
+  if (mode === 'quiz') initQuizOrder();
+  else initTypeOrder();
   document.getElementById('set-select').value = batch;
   render();
 }
 
 function shiftBatch(d) { if (customRange !== null) return; selectBatch(batch + d); }
+
+function toggleMode() {
+  mode = (mode === 'type') ? 'quiz' : 'type';
+  const modeBtn = document.getElementById('mode-btn');
+  if (mode === 'quiz') {
+    modeBtn.textContent = 'Ketik';
+    modeBtn.classList.add('active');
+    initQuizOrder();
+  } else {
+    modeBtn.textContent = 'Tebak';
+    modeBtn.classList.remove('active');
+    initTypeOrder();
+  }
+  render();
+}
+
+function initQuizOrder() {
+  quizOrder = shuffleIndices(batchWords().length);
+  idx = 0;
+  revealed = false;
+}
 
 /* ── shuffle ── */
 function shuffleIndices(len) {
@@ -879,14 +922,54 @@ function initTypeOrder() {
 function render() {
   const ws = batchWords();
   if (!ws.length) return;
-  const w = ws[typeOrder[typeIdx]];
-  const pct = ((typeIdx + 1) / ws.length * 100).toFixed(1);
+
+  const w = (mode === 'quiz' && quizOrder.length) ? ws[quizOrder[idx]] :
+            (mode === 'type' && typeOrder.length) ? ws[typeOrder[typeIdx]] :
+            ws[0];
+  const curIdx = (mode === 'type') ? typeIdx : idx;
+  const pct = ((curIdx + 1) / ws.length * 100).toFixed(1);
 
   document.getElementById('prog-fill').style.width = pct + '%';
-  document.getElementById('prog-label').textContent = `${typeIdx+1} / ${ws.length}`;
-  document.getElementById('nav-counter').textContent = `${typeIdx+1} / ${ws.length}`;
+  document.getElementById('prog-label').textContent = `${curIdx+1} / ${ws.length}`;
+  document.getElementById('nav-counter').textContent = `${curIdx+1} / ${ws.length}`;
 
-  renderTypeCard(w, ws, typeIdx);
+  if (mode === 'quiz') {
+    renderQuizCard(w, ws, curIdx);
+    document.getElementById('btn-reveal').style.display = 'none';
+    document.getElementById('hint-text').textContent = 'ketuk kartu untuk melihat jawaban';
+    document.getElementById('btn-next').textContent = 'Set Berikutnya →';
+    document.getElementById('btn-next').onclick = () => shiftBatch(1);
+  } else {
+    renderTypeCard(w, ws, curIdx);
+    document.getElementById('btn-reveal').style.display = 'block';
+    document.getElementById('hint-text').textContent = 'spasi untuk intip · enter untuk lanjut';
+    document.getElementById('btn-next').textContent = 'Lewati →';
+    document.getElementById('btn-next').onclick = typeNext;
+  }
+}
+
+function renderQuizCard(w, ws, curIdx) {
+  const card = document.getElementById('card');
+  if (!revealed) {
+    card.innerHTML = `
+      <div class="cinner" style="width:100%;padding:0 16px;">
+        <div class="type-meaning" style="font-size: clamp(32px, 6vw, 56px); margin-bottom: 20px;">${w.meaning}</div>
+        ${w.origin ? `<div class="type-orig">${w.origin}</div>` : ''}
+        <div class="quiz-hint" style="margin-top: 30px;"><span>👆</span> ketuk untuk menebak</div>
+      </div>
+      <div id="card-num">${curIdx+1} / ${ws.length}</div>`;
+  } else {
+    const hirSize = w.hir.length > 5 ? 'clamp(36px, 11vw, 70px)' :
+                    w.hir.length > 3 ? 'clamp(50px, 15vw, 90px)' :
+                    'clamp(80px, 22vw, 150px)';
+    card.innerHTML = `
+      <div class="cinner reveal-anim" style="width:100%;padding:0 16px;">
+        <div class="hir" style="font-size: ${hirSize};">${w.hir}</div>
+        <div class="rom" style="margin-bottom: 12px;">${w.rom || ''}</div>
+        <div class="mean" style="font-size: clamp(18px, 3.5vw, 28px); color: var(--t1);">${w.meaning}</div>
+      </div>
+      <div id="card-num">${curIdx+1} / ${ws.length}</div>`;
+  }
 }
 
 function renderTypeCard(w, ws, curIdx) {
@@ -1006,6 +1089,7 @@ function showTypeFeedback(msg, cls) {
 }
 
 function toggleTypeAnswer() {
+  if (mode !== 'type') return;
   typeAnswerVisible = !typeAnswerVisible;
   const btn = document.getElementById('type-reveal-btn');
   const navBtn = document.getElementById('btn-reveal');
@@ -1049,24 +1133,56 @@ function typeNext() {
 
 /* ── card click (refocus input) ── */
 function handleCardClick() {
-  const inp = document.getElementById('type-input');
-  if (inp) inp.focus();
+  if (mode === 'quiz' && !revealed) {
+    revealed = true;
+    render();
+  } else if (mode === 'quiz' && revealed) {
+    nextCard();
+  } else {
+    const inp = document.getElementById('type-input');
+    if (inp) inp.focus();
+  }
 }
 
 /* ── navigation ── */
 function nextCard() {
-  typeNext();
+  if (mode === 'type') { typeNext(); return; }
+  if (mode === 'quiz' && !revealed) {
+    revealed = true;
+    render();
+    return;
+  }
+  const nextIdx = (idx + 1) % batchWords().length;
+  if (mode === 'quiz' && nextIdx === 0) initQuizOrder();
+  idx = nextIdx;
+  revealed = false;
+  render();
+}
+
+function prevCard() {
+  if (mode === 'type') return;
+  const ws = batchWords();
+  idx = (idx - 1 + ws.length) % ws.length;
+  revealed = false;
+  render();
 }
 
 /* ── keyboard shortcuts ── */
 document.addEventListener('keydown', e => {
   if (!document.getElementById('app').classList.contains('on')) return;
+  if (mode === 'type') {
+    if (e.key === ']') shiftBatch(1);
+    if (e.key === '[') shiftBatch(-1);
+    if (e.key === ' ') {
+      e.preventDefault();
+      toggleTypeAnswer();
+    }
+    return;
+  }
+  if (e.key === ' ' || e.key === 'ArrowRight') { e.preventDefault(); nextCard(); }
+  if (e.key === 'ArrowLeft') { e.preventDefault(); prevCard(); }
   if (e.key === ']') shiftBatch(1);
   if (e.key === '[') shiftBatch(-1);
-  if (e.key === ' ') {
-    e.preventDefault();
-    toggleTypeAnswer();
-  }
 });
 
 /* ── mouse wheel on set picker ── */
@@ -1147,7 +1263,8 @@ function applyRange() {
   if (!fromVal || !toVal || fromVal < 1 || toVal > max || fromVal > toVal) return;
 
   customRange = { from: fromVal - 1, to: toVal - 1 };
-  initTypeOrder();
+  if (mode === 'quiz') initQuizOrder();
+  else initTypeOrder();
   closeRange();
   updateSetPickerState();
   render();
@@ -1155,7 +1272,8 @@ function applyRange() {
 
 function clearRange() {
   customRange = null;
-  initTypeOrder();
+  if (mode === 'quiz') initQuizOrder();
+  else initTypeOrder();
   closeRange();
   updateSetPickerState();
   render();
@@ -1187,6 +1305,7 @@ function updateSetPickerState() {
 function resetApp() {
   words = []; batch = 0;
   customRange = null;
+  idx = 0; revealed = false;
   typeIdx = 0; typeDone = false;
   typeAnswerVisible = false;
   try { localStorage.removeItem('hv'); } catch(_){}
