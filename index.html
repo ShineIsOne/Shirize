@@ -2,7 +2,7 @@
 <html lang="id">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>Shirize</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Lora:wght@400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -47,7 +47,7 @@ html, body {
 #import-screen {
   position: fixed; inset: 0; z-index: 50;
   display: flex; align-items: center; justify-content: center;
-  padding: 24px;
+  padding: calc(24px + env(safe-area-inset-top, 0px)) max(24px, env(safe-area-inset-right, 0px)) calc(24px + env(safe-area-inset-bottom, 0px)) max(24px, env(safe-area-inset-left, 0px));
   background: var(--bg);
 }
 .imp-box {
@@ -106,7 +106,7 @@ details pre {
 #topbar {
   flex-shrink: 0;
   display: flex; align-items: center; gap: 12px;
-  padding: 12px 18px 10px;
+  padding: calc(12px + env(safe-area-inset-top, 0px)) max(18px, env(safe-area-inset-right, 0px)) 10px max(18px, env(safe-area-inset-left, 0px));
   border-bottom: 1px solid var(--y1);
   background: var(--bg);
 }
@@ -183,11 +183,16 @@ details pre {
 /* ── MOBILE MEDIA QUERIES ── */
 @media (max-width: 600px) {
   #topbar {
-    padding: 10px 12px;
-    gap: 8px;
+    padding: calc(10px + env(safe-area-inset-top, 0px)) max(6px, env(safe-area-inset-right, 0px)) 10px max(6px, env(safe-area-inset-left, 0px));
+    gap: 4px;
+    justify-content: center;
+  }
+  #set-wrap {
+    gap: 4px;
+    justify-content: center;
   }
   #logo {
-    font-size: 13px;
+    display: none;
   }
   #set-label {
     display: none;
@@ -212,13 +217,13 @@ details pre {
 
 @media (max-height: 650px) {
   #topbar {
-    padding: 6px 12px;
+    padding: calc(6px + env(safe-area-inset-top, 0px)) max(12px, env(safe-area-inset-right, 0px)) 6px max(12px, env(safe-area-inset-left, 0px));
   }
   #prog-row {
     padding: 4px 12px;
   }
   #card-area {
-    padding: 6px;
+    padding: 6px max(6px, env(safe-area-inset-right, 0px)) calc(6px + env(safe-area-inset-bottom, 0px)) max(6px, env(safe-area-inset-left, 0px));
     gap: 6px;
   }
   #card {
@@ -285,7 +290,7 @@ details pre {
 /* ── CARD AREA ── */
 #card-area {
   flex: 1; min-height: 0;
-  padding: 8px 10px 10px;
+  padding: 8px max(10px, env(safe-area-inset-right, 0px)) calc(10px + env(safe-area-inset-bottom, 0px)) max(10px, env(safe-area-inset-left, 0px));
   display: flex; flex-direction: column; gap: 8px;
 }
 
@@ -523,7 +528,7 @@ details pre {
   background: rgba(0,0,0,0.6);
   backdrop-filter: blur(4px);
   align-items: center; justify-content: center;
-  padding: 20px;
+  padding: calc(20px + env(safe-area-inset-top, 0px)) max(20px, env(safe-area-inset-right, 0px)) calc(20px + env(safe-area-inset-bottom, 0px)) max(20px, env(safe-area-inset-left, 0px));
 }
 #range-modal-bg.on { display: flex; }
 #range-modal {
@@ -663,7 +668,6 @@ details pre {
 
       <button id="mode-btn" onclick="toggleMode()" title="Ganti Mode">Tebak</button>
       <button id="range-btn" onclick="openRange()" title="Custom range">⇄ range</button>
-      <button id="reset-btn" onclick="resetApp()">↩</button>
     </div>
   </div>
 
